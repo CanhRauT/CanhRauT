@@ -9,8 +9,8 @@
 
 ## 🛠️ Tech Stack
 
-- Languages: Python, Java, SQL, C/C++, JavaScript  
-- Frameworks & Tools: Git, React, Spring Boot, REST APIs  
+- Languages: Python, JavaScript , HTML, CSS  
+- Frameworks & Tools: Git, React, Node.js, REST APIs  
 - Databases: MySQL, MongoDB  
 - Cloud & Analytics: Oracle Cloud Infrastructure, Tableau, Power BI  
 - Core Concepts: Data Structures & Algorithms, OOP, Database Design, Machine Learning  
